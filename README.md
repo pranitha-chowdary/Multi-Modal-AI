@@ -31,15 +31,6 @@ scripts/                 Dataset download / environment setup helpers
 tests/                   Pytest suite (runs fully offline in "mock" mode)
 ```
 
-## Current status
-
-Phase 0 scaffold: every stage of the pipeline is wired end-to-end and runnable
-**without any GPU, model weights, or datasets**, using deterministic "mock" perception
-agents and a Dijkstra routing baseline. This lets you validate the full architecture,
-data contracts, and orchestration logic immediately, then swap in real trained models
-component-by-component per [PLAN.md](PLAN.md) without changing the pipeline shape.
-
-## Quickstart
 
 ```bash
 # 1. Create environment
